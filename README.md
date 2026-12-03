@@ -53,6 +53,7 @@ My preferred games for android. Because we are all tired of the "pay to win" Goo
 ## Roguelike
 - [Cardinal Quest](https://play.google.com/store/apps/details?id=air.com.tametick.cardinalquest&hl=Us&gl=US) ([Next in the series](https://play.google.com/store/apps/details?id=com.kongregate.mobile.cardinalquest.google))
 - [Pathos: Nethack Codex](https://play.google.com/store/apps/details?id=com.x10host.pathos)
+- [Star Against The Dark](https://play.google.com/store/apps/details?id=ai.antgames.staragainstthedark) (3D space survivor roguelite auto-shooter; [Online Version](https://antgames.ai/play/star-against-the-dark/))
 - [Triglav](https://play.google.com/store/apps/details?id=com.SmokymonkeyS.Triglav&hl=Us&gl=US)
 
 ## Rpg
